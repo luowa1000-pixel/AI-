@@ -1,0 +1,8 @@
+{
+  "name": "AI工具赋能微课视频制作 - 课程导览",
+  "description": "专为大一新生设计的交互式课程主页，详解基于Seedance等AI工具的微课制作全流程与核心技术体系。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
